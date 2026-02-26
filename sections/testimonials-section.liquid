@@ -1,0 +1,137 @@
+
+<style>
+.content-box{
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+}
+.testimonial-section {
+    padding: 60px 20px;
+    display: flex;
+    justify-content: space-between;
+    background: #ffffff;
+}
+.testimonial-slide{
+}
+@media (min-width: 1201px) {
+.testimonial-section {
+    padding: 60px 35px;
+}
+}
+.testimonial-slider {
+    width: 70%;
+}
+.testimonial-slider h4 p {
+    color: #92acae;
+}
+.testimonial-slider h4 strong {
+    color: #4e6b6d !important;
+}
+.testimonial-slide img {
+    max-width: 90px;
+    padding: 20px 0;
+    margin-right: 30px;
+}
+.slick-next, .slick-prev {
+    display: none !important;
+}
+@media only screen and (max-width: 997px) {
+.testimonial-section {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+}
+.testimonial-section h1{
+    padding-bottom: 80px;
+}
+.testimonial-slider h4{
+    padding-bottom: 20px;
+}
+.testimonial-slider {
+    width: 100%;
+}
+}
+</style>
+
+<div class="testimonial-section">
+  <div>
+      <h1>Reviews</h1>
+  </div>
+  <div class="testimonial-slider">
+    {% for block in section.blocks %}
+      <div class="testimonial-slide block-size">
+        <h4>{{ block.settings.testimonial_heading | raw }}</h4>
+        <div class="content-box">
+        {% if block.settings.testimonial_image %}
+          <img src="{{ block.settings.testimonial_image | img_url: 'medium' }}" alt="{{ block.settings.testimonial_heading }}">
+        {% endif %}
+        <p>{{ block.settings.testimonial_text }}</p>
+        </div>
+      </div>
+    {% endfor %}
+  </div>
+</div>
+
+<script>
+  // Initialize the slider on load or section load in Shopify
+  function initTestimonialSlider() {
+    $('.testimonial-slider').slick({
+      infinite: true,
+      slidesToShow: 1,
+      slidesToScroll: 1,
+      autoplay: true,
+      dots: true
+    });
+  }
+
+  // Check if we're in the theme editor (design mode) or on the live site
+  {% if content_for_header contains 'shopify.designMode' %}
+    // Listen for section load in the theme editor
+    $(document).on('shopify:section:load', function() {
+      initTestimonialSlider();
+    });
+  {% else %}
+    // On live site, initialize on document ready
+    $(document).ready(function() {
+      initTestimonialSlider();
+    });
+  {% endif %}
+</script>
+
+
+{% schema %}
+{
+  "name": "Testimonials Section",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "testimonial",
+      "name": "Testimonial",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "testimonial_image",
+          "label": "Image"
+        },
+        {
+          "type": "richtext",
+          "id": "testimonial_heading",
+          "label": "Heading"
+        },
+        {
+          "type": "textarea",
+          "id": "testimonial_text",
+          "label": "Text"
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Testimonials",
+      "category": "Custom Sections"
+    }
+  ]
+}
+{% endschema %}

@@ -1,0 +1,681 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "kicker-about-block": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "",
+            "enable_line": false,
+            "text_size": 3
+          }
+        },
+        "heading-about-block": {
+          "type": "heading",
+          "settings": {
+            "title": "",
+            "text_size": 10
+          }
+        },
+        "text_KJAYzd": {
+          "type": "text",
+          "settings": {
+            "richtext": "<h1>The Science Behind Maydi+</h1><h2>Formulated to be the best skincare for mature and mid-life skin</h2>",
+            "text_size": 6
+          }
+        }
+      },
+      "block_order": [
+        "kicker-about-block",
+        "heading-about-block",
+        "text_KJAYzd"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/THE_SCIENCE_BEHIND_MAYDI.png",
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom-content-2": {
+      "type": "section-custom-content",
+      "blocks": {
+        "custom-content-2-0": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "OUR SCIENTIFIC  APPROACH",
+            "text": "<ul><li> Researching the life journey of skin and the characteristics of ageing skin</li><li>Developing expert formulations targeted at mid-life skin, powered by the active ingredients in frankincense and enhanced with world leading ingredients</li><li>Proving that MAYDI+™ works with independent clinical testing and user trials</li></ul>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#ffffff"
+          }
+        },
+        "custom-content-2-1": {
+          "type": "video",
+          "settings": {
+            "object_position": "center-center",
+            "image": "shopify://shop_images/Expert_Formulations_Skincare.png",
+            "video_link": "",
+            "popup_text": "",
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "link_text": "",
+            "link": "shopify://pages/faq",
+            "button_color": "btn--white",
+            "button_style": "btn--soft"
+          }
+        }
+      },
+      "block_order": [
+        "custom-content-2-0",
+        "custom-content-2-1"
+      ],
+      "settings": {
+        "height": "use_screen_two_thirds",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 40,
+        "padding_bottom": 0
+      }
+    },
+    "section_announcement_Jpq7ef": {
+      "type": "section-announcement",
+      "blocks": {
+        "text_YLfXKd": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Increased Elasticity</p>"
+          }
+        },
+        "icon_block_AATkGz": {
+          "type": "icon_block",
+          "settings": {
+            "text": "<p>Improved Skin Firmness </p>",
+            "icon_name": "icon-leaf",
+            "icon_color": "#aaaaaa",
+            "icon_alt_width": 33
+          }
+        },
+        "text_QBbNLx": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Reduced deep lines</p>"
+          }
+        },
+        "text_9iz7qD": {
+          "type": "text",
+          "settings": {
+            "text": "<p>More hydrated</p>"
+          }
+        },
+        "text_y3BiGb": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Easily absorbed</p>"
+          }
+        },
+        "text_a9TM9R": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Results in 4 weeks</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_YLfXKd",
+        "icon_block_AATkGz",
+        "text_QBbNLx",
+        "text_9iz7qD",
+        "text_y3BiGb",
+        "text_a9TM9R"
+      ],
+      "settings": {
+        "bg_color": "#a2b0b0",
+        "color": "#fffff4",
+        "text_size": 7,
+        "padding_top": 44,
+        "padding_bottom": 44
+      }
+    },
+    "section_gallery_text_cCkYJF": {
+      "type": "section-gallery-text",
+      "blocks": {
+        "text_RTfx77": {
+          "type": "text",
+          "settings": {
+            "title": "Formulated to be the best skincare for mature and mid-life skin",
+            "title_size": 5,
+            "text": "<p>Each or our formulations contains our key ingredient, Frankincense (Boswellia frereana), scientifically proven to inhibit the breakdown of collagen, plus clinically tested active ingredients and botanical extracts all designed to give your skin beneficial results </p>",
+            "body_size": 4,
+            "text_align": "text-left"
+          }
+        }
+      },
+      "block_order": [
+        "text_RTfx77"
+      ],
+      "settings": {
+        "bg": "palette--light bg--neutral",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1,
+        "width": "wrapper",
+        "padding_top": 66,
+        "padding_bottom": 36
+      }
+    },
+    "section_video_player_EPLHVx": {
+      "type": "section-video-player",
+      "name": "Video",
+      "settings": {
+        "video": "shopify://files/videos/MAYDI+™ Brand Video.mp4",
+        "video_link": "",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_html_U3G6Ya": {
+      "type": "section-html",
+      "disabled": true,
+      "name": "Custom HTML",
+      "settings": {
+        "html": "<video autoplay muted loop playsinline style=\"max-width:100%; height:auto;\">\n  <source src=\"{{ 'your-video-file.mp4' | file_url }}\" type=\"video/mp4\">\n  Your browser does not support the video tag.\n</video>",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "custom_block_kDrRhV": {
+      "type": "custom-block",
+      "blocks": {
+        "block_kyxB8U": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/franking.svg",
+            "heading": "POWERFUL Frankincense",
+            "text": "Our key ingredient, Frankincense (Boswellia frereana), is scientifically proven to inhibit collagen breakdown, helping to maintain the skin’s structure and reduce visible signs of aging."
+          }
+        },
+        "block_DCW4Bx": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/ingreedy.svg",
+            "heading": "Proven Actives",
+            "text": "Every product is packed with clinically tested, results-driven active ingredients, including Retinol, Peptides, Tripeptides, Vitamin C, Argireline Amplified, Panthenol, and Plankton Extract. These deliver targeted benefits for visibly healthier, more radiant skin."
+          }
+        },
+        "block_qWh3wb": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/botanical_dd9cadaa-8b54-46cd-9da1-d5c994f1d1ae.svg",
+            "heading": "Botanical Extracts",
+            "text": "We harness the power of nature with naturally derived plant-based ingredients such as Aloe Vera, Jojoba, Shea Butter, Julibrissin Bark Extract, and Sunflower Seed Oil. These botanical extracts soothe, nourish, and enhance the skin’s natural resilience."
+          }
+        },
+        "block_UwgBt3": {
+          "type": "block",
+          "settings": {
+            "image": "shopify://shop_images/performanceicon.svg",
+            "heading": "Performance Formulations",
+            "text": "We believe in results. Our award-winning skincare development team created the MAYDI+ range using a precise blend of peptides, botanical extracts, and clinically proven actives. We chose to include a mixture of peptide, naturally derived plant extracts and well-known ingredients to work in combination with the Boswellia frereana. Every ingredient was chosen specifically for it’s function and to support the hero ingredient, Frankincense”."
+          }
+        }
+      },
+      "block_order": [
+        "block_kyxB8U",
+        "block_DCW4Bx",
+        "block_qWh3wb",
+        "block_UwgBt3"
+      ],
+      "settings": {}
+    },
+    "section_custom_content_jcxQz8": {
+      "type": "section-custom-content",
+      "blocks": {
+        "text_jhHpmq": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Proven results",
+            "text": "<p>Part of our scientific approach to developing this advanced range of skincare products was demonstrating the efficacy of the active ingredients and proving that each formulation made a significant improvement to mid-life skin.</p><p>Independent clinical testing and consumer trials confirmed the real-world results of MAYDI+™ on women aged 45 plus.</p>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#ffffff"
+          }
+        },
+        "image_tVa4wy": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Brightening_Daily_Serum.png",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_jhHpmq",
+        "image_tVa4wy"
+      ],
+      "settings": {
+        "height": "use_screen_two_thirds",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "#ffffff",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_gallery_text_PazExc": {
+      "type": "section-gallery-text",
+      "blocks": {
+        "text_at9NAV": {
+          "type": "text",
+          "settings": {
+            "title": "Clinical Trial",
+            "title_size": 5,
+            "text": "<p>At MAYDI+™, we prioritise proven results, which is why invested in rigorous clinical testing. An independent skin testing laboratory conducted an 8-week trial with 30 women aged 35 and over, ensuring that our formulation delivers measurable performance and efficacy.</p>",
+            "body_size": 4,
+            "text_align": "text-left"
+          }
+        }
+      },
+      "block_order": [
+        "text_at9NAV"
+      ],
+      "settings": {
+        "bg": "palette--light bg--neutral",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1,
+        "width": "wrapper",
+        "padding_top": 66,
+        "padding_bottom": 36
+      }
+    },
+    "section_faq_PU4nQW": {
+      "type": "section-faq",
+      "blocks": {
+        "text_6b84Lm": {
+          "type": "text",
+          "settings": {
+            "title": "RENEWAL DAY CREAM",
+            "content": "<ul><li>Skin elasticity increased by up to 80% after 8 weeks*</li><li>Skin firmness increased by up to 40% after 8 weeks*</li><li>Wrinkle depth reduced by up to 19% after 4 weeks*</li></ul><p>*Test panel of 35 women aged 35 years+ over an 8 week period.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_6b84Lm"
+      ],
+      "settings": {
+        "title": "",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 4,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 100
+      }
+    },
+    "section_gallery_text_BGLMRn": {
+      "type": "section-gallery-text",
+      "blocks": {
+        "text_QyDH9w": {
+          "type": "text",
+          "settings": {
+            "title": "User Trials",
+            "title_size": 5,
+            "text": "<p>To guarantee the effectiveness of all MAYDI+™ products,  we commissioned user trial testing by an independent skin testing lab on 80 real women aged 45 years+ over a 2 week period.  This is part of our commitment to product performance and proven results.</p>",
+            "body_size": 4,
+            "text_align": "text-left"
+          }
+        }
+      },
+      "block_order": [
+        "text_QyDH9w"
+      ],
+      "settings": {
+        "bg": "palette--dark bg--invert",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1,
+        "width": "wrapper",
+        "padding_top": 66,
+        "padding_bottom": 36
+      }
+    },
+    "section_faq_Ny4wjc": {
+      "type": "section-faq",
+      "blocks": {
+        "text_6xALnr": {
+          "type": "text",
+          "settings": {
+            "title": "RENEWAL DAY CREAM",
+            "content": "<ul><li>Skin felt less dry 97%*</li><li>Skin looks and feels smoother 86%*</li><li>Skin felt firmer 83%*</li><li>Skin redness was reduced 83%*</li></ul><p>*User panel of 80 women 45 years+ over a 2 week period. Conducted in an independent user trial study in 2023</p>"
+          }
+        },
+        "text_FGgB7Q": {
+          "type": "text",
+          "settings": {
+            "title": "REJUVENATING NIGHT CREAM",
+            "content": "<ul><li>Skin felt immediately hydrated 96%*</li><li>Skin felt immediately soothed 93%*</li><li>Skin feels softer 94%*</li><li>Skin looks and feels firmer 82%*</li></ul><p>*User panel of 80 women 45 years+ over a 2 week period. Conducted in an independent user trial study in 2023.</p>"
+          }
+        },
+        "text_X68tLe": {
+          "type": "text",
+          "settings": {
+            "title": "PEPTIDE EYE CREAM",
+            "content": "<ul><li>Skin felt soothed, comfortable, and nourished 90%*</li><li>Skin around eyes looked more radiant 80%* </li><li>Skin looked healthier 85%*</li></ul><p>*User panel of 80 women 45 years+ over a 2 week period. Conducted in an independent user trial study in 2023.</p>"
+          }
+        },
+        "text_HcATx3": {
+          "type": "text",
+          "settings": {
+            "title": "BRIGHTNENING DAILY SERUM",
+            "content": "<ul><li>After the first application skin feels hydrated 95%* </li><li>After 2 weeks skin feels less dry 93%*</li><li>After 2 weeks skin feels plumper 76%*</li><li>After 2 weeks skin feels more youthful 75%*</li></ul><p>*User panel of 80 women 45 years+ over a 2 week period. Conducted in an independent user trial study in 2023.</p>"
+          }
+        },
+        "text_fqWLmy": {
+          "type": "text",
+          "settings": {
+            "title": "HYDRATING TREATMENT MASK",
+            "content": "<ul><li>Skin felt soothed comfortable and nourished 90%* </li><li>Lightweight and easily absorbed 87%* </li><li>Skin looked healthier 85%* </li></ul><p>*User panel of 80 women 45 years+ over a 2 week period. Conducted in an independent user trial study in 2023.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_6xALnr",
+        "text_FGgB7Q",
+        "text_X68tLe",
+        "text_HcATx3",
+        "text_fqWLmy"
+      ],
+      "settings": {
+        "title": "",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 4,
+        "text_color": "text--neutral",
+        "bg": "palette--dark bg--invert",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 100
+      }
+    },
+    "section_gallery_text_NfnPtJ": {
+      "type": "section-gallery-text",
+      "blocks": {
+        "text_hAkVMi": {
+          "type": "text",
+          "settings": {
+            "title": "Understanding your skin",
+            "title_size": 5,
+            "text": "<p>As we age, particularly during and after menopause, hormonal<br/>changes accelerate the natural aging process of our skin. </p><p>If you experience any of signs below, MAYDI+™ is for you.</p>",
+            "body_size": 4,
+            "text_align": "text-left"
+          }
+        }
+      },
+      "block_order": [
+        "text_hAkVMi"
+      ],
+      "settings": {
+        "bg": "palette--light bg--accent",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1,
+        "width": "wrapper",
+        "padding_top": 66,
+        "padding_bottom": 36
+      }
+    },
+    "section_columns_PBeGnr": {
+      "type": "section-columns",
+      "blocks": {
+        "text_block_mAKhWX": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Thinner SKin",
+            "text": "<p>Declining oestrogen levels contribute to thinner, more fragile skin, making it more prone to bruising and damage.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_Bpcyzn": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Dryness",
+            "text": "<p>Aging skin loses its ability to retain moisture, leading to dryness and discomfort.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_BcgjYz": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Slower Healing",
+            "text": "<p>The skin’s ability to repair itself diminishes over time, resulting in slower wound healing.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_kiDKt8": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Facial Hair",
+            "text": "<p>Hormonal shifts can lead to increased facial hair growth for some women.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_K63C6Q": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Collagen Loss",
+            "text": "<p>Aging reduces collagen, causing sagging, wrinkles, puffiness, and larger pores.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_jezaVQ": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "pH Changes",
+            "text": "<p>The skin’s pH balance shifts, making it more sensitive and prone to irritation, redness, and rashes.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_ekh6EN": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Visible Signs of Aging",
+            "text": "<p>With reduced collagen and elastin, signs like sagging, fine lines, and wrinkles become more pronounced.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        },
+        "text_block_FUX3CH": {
+          "type": "text_block",
+          "settings": {
+            "enable_image": true,
+            "shape_class": "clip-hexagon",
+            "title": "Hot Flashes",
+            "text": "<p></p><p>Common during perimenopause, hot flashes can temporarily affect the skin’s appearance and comfort.</p>",
+            "button_label": "",
+            "button_link": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn--soft",
+            "enable_video": false,
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "video_button_color": "text--white"
+          }
+        }
+      },
+      "block_order": [
+        "text_block_mAKhWX",
+        "text_block_Bpcyzn",
+        "text_block_BcgjYz",
+        "text_block_kiDKt8",
+        "text_block_K63C6Q",
+        "text_block_jezaVQ",
+        "text_block_ekh6EN",
+        "text_block_FUX3CH"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--accent",
+        "align_text": "text-left",
+        "scale_image": true,
+        "wh_ratio": 1.7,
+        "grid_large": 5,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "progress_bar_mobile": true,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 66
+      }
+    },
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "custom-content-2",
+    "section_announcement_Jpq7ef",
+    "section_gallery_text_cCkYJF",
+    "section_video_player_EPLHVx",
+    "section_html_U3G6Ya",
+    "custom_block_kDrRhV",
+    "section_custom_content_jcxQz8",
+    "section_gallery_text_PazExc",
+    "section_faq_PU4nQW",
+    "section_gallery_text_BGLMRn",
+    "section_faq_Ny4wjc",
+    "section_gallery_text_NfnPtJ",
+    "section_columns_PBeGnr",
+    "main"
+  ]
+}

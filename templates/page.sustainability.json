@@ -1,0 +1,357 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "story-hero-kicker-block": {
+          "type": "kicker",
+          "disabled": true,
+          "settings": {
+            "kicker": "<p>Introducing</p>",
+            "enable_line": false,
+            "text_size": 3
+          }
+        },
+        "story-hero-heading-block": {
+          "type": "heading",
+          "settings": {
+            "title": "SUSTAINABLE SKINCARE",
+            "text_size": 10
+          }
+        }
+      },
+      "block_order": [
+        "story-hero-kicker-block",
+        "story-hero-heading-block"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/Frankincense_Tree_Somaliland_FairWild_Audit.jpg",
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 15,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "custom-content-2": {
+      "type": "section-custom-content",
+      "blocks": {
+        "custom-content-2-0": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Protecting & respecting the planet",
+            "text": "<p>At MAYDI+™, we’re committed to making choices that protect and respect our planet. Sustainability and developing sustainable skincare products drives our decisions at every stage—from ingredient sourcing to packaging, distribution and how we operate as a business. </p>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7"
+          }
+        },
+        "custom-content-2-1": {
+          "type": "video",
+          "settings": {
+            "video_bg": "shopify://files/videos/FairWild Frankincense Somaliland MAYDI+ video.mp4",
+            "object_position": "center-center",
+            "video_link": "",
+            "popup_text": "",
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "link_text": "Our Frankincense | FairWild Certified",
+            "link": "#",
+            "button_color": "btn--white",
+            "button_style": "btn--soft"
+          }
+        }
+      },
+      "block_order": [
+        "custom-content-2-0",
+        "custom-content-2-1"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--full",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "custom-content-1": {
+      "type": "section-custom-content",
+      "blocks": {
+        "image_FrBJpk": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Frankincense_Resin_Somaliland.jpg",
+            "overlay_opacity": 5,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--bottom-center",
+            "text_color": "text--white",
+            "link_text": "Shop Now",
+            "link": "https://maydiplus.com/collections/all-skincare",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "custom-content-1-1": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Planet Friendly Ingredients",
+            "text": "<ul><li>As part of our sustainable skincare range many of the active ingredients are produced using <strong>green extraction processes</strong>, which minimise waste and reduce environmental impact while delivering high efficacy.</li><li>Our hero ingredient, <strong>Frankincense</strong>, is <strong>FairWild certified</strong>, ensuring sustainable harvesting practices and fair pay for local harvesters.</li></ul>",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7"
+          }
+        }
+      },
+      "block_order": [
+        "image_FrBJpk",
+        "custom-content-1-1"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--full",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_custom_content_fHH7Rn": {
+      "type": "section-custom-content",
+      "blocks": {
+        "text_BPbmxk": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Sustainable skincare & packaging",
+            "text": "<ul><li><strong>Cartons</strong>: Our packaging is crafted by a <strong>B-Corp</strong>-accredited supplier using <strong>FSC-certified board material.</strong> Printed with <strong>vegetable-based inks</strong> and water-based coatings, our cartons are fully <strong>recyclable and biodegradable.</strong></li><li><strong>Chemical-free printing plates</strong> are recycled after use.</li><li>Onsite waste compaction reduces waste collections by 80%.</li><li>Waste card from the print process is recycled, and foil scrap from our logo is <strong>repurposed as fuel in the cement industry</strong>.</li><li>Conventional printing methods (instead of UV printing) reduce energy consumption.</li><li><strong>Glass Containers</strong>: Our jars and serum bottles are made from <strong>100% recyclable glass</strong>, easily processed in home recycling systems, and the supplier has an ISO 14001 environmental certification. </li><li><strong>Labels</strong>: FSC-certified and printed with <strong>vegetable-based inks</strong>, our labels are supplied by a sustainable partner with a <strong>net-zero waste policy</strong>. Their manufacturing is championed by a ‘<strong>Green Team,’</strong> ensuring efficient, waste-free operations.</li></ul>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7"
+          }
+        },
+        "video_WBePRM": {
+          "type": "video",
+          "settings": {
+            "video_bg": "shopify://files/videos/MAYDI+ All Skincare cartons High Res Reflection.mp4",
+            "object_position": "center-center",
+            "image": "shopify://shop_images/Renewal_Day_Cream_Pair_Reflection_46d0496f-b6b7-4b32-b8d5-bb5bd43d125a.jpg",
+            "video_link": "",
+            "popup_text": "",
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "link_text": "",
+            "link": "#",
+            "button_color": "btn--white",
+            "button_style": "btn--soft"
+          }
+        }
+      },
+      "block_order": [
+        "text_BPbmxk",
+        "video_WBePRM"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--full",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "section_custom_content_Lgfgfc": {
+      "type": "section-custom-content",
+      "blocks": {
+        "text_rRxTD6": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Eco-Conscious Operations",
+            "text": "<ul><li>Our warehouse uses <strong>100% recyclable packaging materials,</strong> including recycled cardboard boxes, paper shipping tape, and packing paper.</li><li>Operations are <strong>energy efficient, with low-power LED lighting </strong>and a paperless admin system, saving over 540,000 sheets of paper annually thanks to handheld scanners.</li><li>We leverage cloud storage and collaboration tools like Zoom and Teams to reduce travel emissions. We print only when essential and prioritise digital workflows.</li></ul><p>We’re are  continuously learning and striving to do better with the Maydi+ sustainable skincare range. We are driven by a commitment to care for people and the planet.</p>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7"
+          }
+        },
+        "video_zUC7NU": {
+          "type": "video",
+          "settings": {
+            "video_bg": "shopify://files/videos/Warehouse video MAYDI+™.mp4",
+            "object_position": "center-center",
+            "video_link": "",
+            "popup_text": "",
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "link_text": "Eco- Conscious Distribution | Operations | Team Working",
+            "link": "#",
+            "button_color": "btn--white",
+            "button_style": "btn--soft"
+          }
+        }
+      },
+      "block_order": [
+        "text_rRxTD6",
+        "video_zUC7NU"
+      ],
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--full",
+        "padding_top": 50,
+        "padding_bottom": 0
+      }
+    },
+    "icons": {
+      "type": "section-icons",
+      "blocks": {
+        "icons-0": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-leaf",
+            "icon_color": "#aaaaaa",
+            "title": "Nature",
+            "text": "<p>Harnessing the power of Frankincense and nature's best ingredients</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-1": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-water",
+            "icon_color": "#aaaaaa",
+            "title": "Science",
+            "text": "<p>Active ingredients, green chemistry, clinical and user trials </p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-2": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-star-rating",
+            "icon_color": "#aaaaaa",
+            "title": "Performance",
+            "text": "<p>Expertly formulated skincare with the data to prove it works</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "icons-0",
+        "icons-1",
+        "icons-2"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--accent",
+        "icons_size": 30,
+        "icon_alignment": "icon--top",
+        "layout": "grid--stacked",
+        "align_text": "text-left",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "main",
+    "custom-content-2",
+    "custom-content-1",
+    "section_custom_content_fHH7Rn",
+    "section_custom_content_Lgfgfc",
+    "icons"
+  ]
+}

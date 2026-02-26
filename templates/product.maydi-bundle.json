@@ -1,0 +1,623 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "main": {
+      "type": "maydi-product",
+      "blocks": {
+        "title": {
+          "type": "title",
+          "settings": {
+            "text_size": 9,
+            "product_show_cutline": true,
+            "show_rating": true,
+            "show_rating_count": false,
+            "padding_bottom": 20
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {
+            "price_size": 5,
+            "padding_bottom": 40
+          }
+        },
+        "variants": {
+          "type": "variant-selectors",
+          "settings": {
+            "option_size_swatch": 34,
+            "option_size_radio": 50,
+            "option_space": 30,
+            "padding_bottom": 30
+          }
+        },
+        "subscriptions": {
+          "type": "subscription",
+          "settings": {
+            "subscriptions_enable_selectors": true,
+            "padding_bottom": 20
+          }
+        },
+        "quantity": {
+          "type": "quantity",
+          "settings": {
+            "show_quantity": true,
+            "padding_bottom": 20
+          }
+        },
+        "sizes-remaining": {
+          "type": "size-remaining",
+          "settings": {
+            "info_page": "",
+            "title": "",
+            "show_remaining": true,
+            "show_remaining_style": "low",
+            "countdown": 10,
+            "padding_bottom": 0
+          }
+        },
+        "buttons": {
+          "type": "add-buttons",
+          "settings": {
+            "enable_payment_button": true,
+            "enable_gift_card_recipient": true,
+            "padding_bottom": 20
+          }
+        },
+        "description": {
+          "type": "description",
+          "settings": {
+            "style": "tabs",
+            "enable_description": true,
+            "read_more": false,
+            "icon_description": "",
+            "description_expanded": true,
+            "title_1": "How to use",
+            "icon_name_1": "",
+            "raw_content_1": "<p>{{ product.metafields.custom.how_to_use | metafield_tag }}</p>",
+            "title_2": "",
+            "icon_name_2": "",
+            "raw_content_2": "",
+            "title_3": "",
+            "icon_name_3": "",
+            "raw_content_3": "",
+            "title_4": "",
+            "icon_name_4": "",
+            "raw_content_4": "",
+            "title_5": "",
+            "icon_name_5": "",
+            "raw_content_5": "",
+            "padding_bottom": 20
+          }
+        },
+        "upsell": {
+          "type": "upsell",
+          "settings": {
+            "title": "Buy it with",
+            "upsell_type": "product_single",
+            "product": "brightening-daily-face-serum-30ml",
+            "upsell_product_list": [],
+            "upsell_list_limit": 1,
+            "padding_bottom": 20
+          }
+        },
+        "pickup": {
+          "type": "pickup",
+          "disabled": true,
+          "settings": {
+            "padding_bottom": 20
+          }
+        },
+        "sharing": {
+          "type": "sharing",
+          "settings": {
+            "share_label": "Share",
+            "target_device": "",
+            "padding_bottom": 20
+          }
+        }
+      },
+      "block_order": [
+        "title",
+        "price",
+        "variants",
+        "subscriptions",
+        "quantity",
+        "sizes-remaining",
+        "buttons",
+        "description",
+        "upsell",
+        "pickup",
+        "sharing"
+      ],
+      "settings": {
+        "layout": "thumbnails-below@slides",
+        "image_width": "wide",
+        "image_spacing": 10,
+        "align": "left",
+        "bg": "palette--light bg--neutral",
+        "mobile_layout": "carousel",
+        "enable_video_looping": true,
+        "zoom_enable": true,
+        "alt_text_enable": true,
+        "alt_text_icon": "icon-ruler",
+        "product_breadcrumbs_enable": false,
+        "product_breadcrumbs_list": [],
+        "width": "wrapper",
+        "padding_top": 24,
+        "padding_bottom": 36
+      }
+    },
+    "section_richtext_FENn7D": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_rApADW": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "MAYDI+™ ETHOS",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "text_N9iLMH": {
+          "type": "text",
+          "settings": {
+            "text": "<p>We are committed to clinical and user trials where our products are  tested on real women to proven their effectiveness. We are vegan, and our frankincense is harvested to FairWild sustainable standards by farmers in Somaliland. We aim to be as sustainable as possible with our packaging and care about the planet. </p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_rApADW",
+        "text_N9iLMH"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 2000,
+        "width": "wrapper--narrow",
+        "padding_top": 60,
+        "padding_bottom": 20
+      }
+    },
+    "section_logos_qe94ga": {
+      "type": "section-logos",
+      "blocks": {
+        "logo_image_LkWEqa": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/maydi.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_9ipGR7": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/user-trials.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_rY6zz9": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/vegan.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_6RzMrC": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/madeinuk.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_wwfQe4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/clinically.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_dgyy46": {
+          "type": "logo_image",
+          "settings": {
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_LkWEqa",
+        "logo_image_9ipGR7",
+        "logo_image_rY6zz9",
+        "logo_image_6RzMrC",
+        "logo_image_wwfQe4",
+        "logo_image_dgyy46"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--neutral",
+        "enable_marquee": true,
+        "marquee_speed": 30,
+        "width": "wrapper--none",
+        "padding_top": 36,
+        "padding_bottom": 56
+      }
+    },
+    "section_gallery_krfYFm": {
+      "type": "section-gallery",
+      "blocks": {
+        "image_LPLtwi": {
+          "type": "image",
+          "settings": {
+            "image": "{{ product.metafields.custom.statistic_one.value }}",
+            "link": ""
+          }
+        },
+        "image_MpCWHn": {
+          "type": "image",
+          "settings": {
+            "image": "{{ product.metafields.custom.statistic_two.value }}",
+            "link": ""
+          }
+        },
+        "image_fCwxPj": {
+          "type": "image",
+          "settings": {
+            "image": "{{ product.metafields.custom.statistic_three.value }}",
+            "link": ""
+          }
+        },
+        "image_dkmwe3": {
+          "type": "image",
+          "settings": {
+            "image": "{{ product.metafields.custom.statistic_four.value }}",
+            "link": ""
+          }
+        }
+      },
+      "block_order": [
+        "image_LPLtwi",
+        "image_MpCWHn",
+        "image_fCwxPj",
+        "image_dkmwe3"
+      ],
+      "disabled": true,
+      "settings": {
+        "scale_image": false,
+        "wh_ratio": 0.5,
+        "bg": "palette--dark bg--invert",
+        "add_gutters": true,
+        "progress_bar": "mobile",
+        "grid_large": 4,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "width": "wrapper--full",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_hero_CjXdte": {
+      "type": "section-hero",
+      "blocks": {
+        "kicker_cM7DAB": {
+          "type": "kicker",
+          "disabled": true,
+          "settings": {
+            "kicker": "Introducing",
+            "enable_line": false,
+            "text_size": 4
+          }
+        },
+        "heading_kmp7xh": {
+          "type": "heading",
+          "disabled": true,
+          "settings": {
+            "title": "Image banner",
+            "text_size": 10
+          }
+        },
+        "text_AJ9nF8": {
+          "type": "text",
+          "disabled": true,
+          "settings": {
+            "richtext": "<p>This area is used to describe your store.</p>",
+            "text_size": 6
+          }
+        },
+        "button_pktgdK": {
+          "type": "button",
+          "disabled": true,
+          "settings": {
+            "link_text_1": "View products",
+            "link_1": "",
+            "button_size_1": "btn--long",
+            "button_style_1": "btn",
+            "button_color_1": "btn--white",
+            "link_text_2": "Learn more",
+            "link_2": "",
+            "button_size_2": "btn--long",
+            "button_style_2": "btn-text-thick-line",
+            "button_color_2": "btn--white",
+            "link_text_3": "",
+            "link_3": "",
+            "button_size_3": "btn--long",
+            "button_style_3": "btn-text-thick-line",
+            "button_color_3": "btn--white"
+          }
+        }
+      },
+      "block_order": [
+        "kicker_cM7DAB",
+        "heading_kmp7xh",
+        "text_AJ9nF8",
+        "button_pktgdK"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/Contents_Line-Up_Opt_01_Reflection_Lo_Res.jpg",
+        "height": "use_image",
+        "overlay_opacity": 0,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": false,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--full",
+        "padding_top": 66,
+        "padding_bottom": 66
+      }
+    },
+    "section_accordion_PeR3fh": {
+      "type": "section-accordion",
+      "blocks": {
+        "text_cULmaa": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ product.metafields.custom.ingredients | metafield_tag }}</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_cULmaa"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Ingredients",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--accent",
+        "width": "wrapper--full",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_accordion_MN7Dfx": {
+      "type": "section-accordion",
+      "blocks": {
+        "text_MANQRD": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ product.metafields.custom.results | metafield_tag }}</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_MANQRD"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "Results",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--accent",
+        "width": "wrapper--full",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_accordion_yDqrz8": {
+      "type": "section-accordion",
+      "blocks": {
+        "text_kVHUhR": {
+          "type": "text",
+          "settings": {
+            "title": "",
+            "text": "<p>{{ product.metafields.custom.how_to_use | metafield_tag }}</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_kVHUhR"
+      ],
+      "disabled": true,
+      "settings": {
+        "title": "How to use",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--accent",
+        "width": "wrapper--full",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image-with-text-2": {
+      "type": "section-double",
+      "blocks": {
+        "text": {
+          "type": "text",
+          "settings": {
+            "kicker": "Complete your skincare regime",
+            "title": "",
+            "text": "",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": ""
+          }
+        },
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "{{ product.metafields.custom.second_image.value }}",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text",
+        "image"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--full",
+        "padding_top": 0,
+        "padding_bottom": 60
+      }
+    },
+    "section_icons_3rqHXY": {
+      "type": "section-icons",
+      "blocks": {
+        "icon_block_aJjppM": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-rating",
+            "icon_alt": "shopify://shop_images/stars.svg",
+            "icon_color": "#aaaaaa",
+            "title": "Rhian, Pembrokeshire UK",
+            "text": "<p>I absolutely <strong>loved the whole range!</strong> The night cream felt so decadent – it was like having a <strong>luxury facial</strong> at home. Within a few weeks I noticed a<strong> distinct difference</strong> around my eyes, and people were commenting on how <strong>healthy</strong> my skin was looking.</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icon_block_MdfR8A": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-star-rating",
+            "icon_alt": "shopify://shop_images/stars.svg",
+            "icon_color": "#aaaaaa",
+            "title": "Monica, Bristol UK",
+            "text": "<p>I have been very <strong>impressed </strong>with this cream which I have been using for 2 months. The non greasy formula is quickly absorbed and my skin feels <strong>nourished and appears plumper.</strong> Fine lines are not so obvious and my skin tone has <strong>noticeably improved so much</strong> so that I feel happy not wearing foundation.</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icon_block_c6nAtQ": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-phone",
+            "icon_alt": "shopify://shop_images/stars.svg",
+            "icon_color": "#aaaaaa",
+            "title": "Ann, Oxford UK",
+            "text": "<p><strong>My lines look less prominent</strong> after using the day cream which I think could be the argireline peptide which has a botox relaxing effect on wrinkles plus the frankincense and hyaluronic acid help too. <strong>I love the whipped texture</strong> which feels luxurious to use. <strong>I definitely recommend the Renewal Day Cream.</strong></p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "icon_block_aJjppM",
+        "icon_block_MdfR8A",
+        "icon_block_c6nAtQ"
+      ],
+      "settings": {
+        "title": "Customer Reviews",
+        "bg": "palette--light bg--accent",
+        "icons_size": 30,
+        "icon_alignment": "icon--top",
+        "layout": "grid--slider",
+        "align_text": "text-center",
+        "width": "wrapper",
+        "padding_top": 70,
+        "padding_bottom": 100
+      }
+    },
+    "related": {
+      "type": "related",
+      "settings": {
+        "heading": "You might also like",
+        "bg": "palette--light bg--neutral",
+        "grid_large": 4,
+        "grid_medium": 3,
+        "grid_small": 1.2,
+        "related_products_enable": true,
+        "limit": 6,
+        "product_recommendations_heading": "Related products",
+        "show_recently_viewed": true,
+        "product_recently_limit": 6,
+        "product_recently_minimum": 4,
+        "product_recently_heading": "Recently viewed",
+        "width": "wrapper--full",
+        "padding_top": 66,
+        "padding_bottom": 100
+      }
+    }
+  },
+  "order": [
+    "main",
+    "section_richtext_FENn7D",
+    "section_logos_qe94ga",
+    "section_gallery_krfYFm",
+    "section_hero_CjXdte",
+    "section_accordion_PeR3fh",
+    "section_accordion_MN7Dfx",
+    "section_accordion_yDqrz8",
+    "image-with-text-2",
+    "section_icons_3rqHXY",
+    "related"
+  ]
+}

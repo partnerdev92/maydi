@@ -1,0 +1,214 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "kicker-block": {
+          "type": "kicker",
+          "disabled": true,
+          "settings": {
+            "kicker": "<p>Introducing</p>",
+            "enable_line": false,
+            "text_size": 3
+          }
+        },
+        "heading-block": {
+          "type": "heading",
+          "settings": {
+            "title": "<p>FAQ</p>",
+            "text_size": 10
+          }
+        }
+      },
+      "block_order": [
+        "kicker-block",
+        "heading-block"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/MAYDI_Sage_Green.png",
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 5,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "main": {
+      "type": "page",
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 32
+      }
+    },
+    "accordion-section-2": {
+      "type": "section-faq",
+      "blocks": {
+        "accordion_block_2_0": {
+          "type": "text",
+          "settings": {
+            "title": "How long will it take for my products to arrive?",
+            "content": "<ul><li>We are so excited for you to receive your products! We aim to process all orders for shipment within 1-2 business days. You will receive an order confirmation and a shipping confirmation email that contains your tracking information. If you're in the UK, your order usually arrives in 3-5 business days. If you're in the rest of Europe, your order usually arrives in 7-15 business days. For orders going to the rest of the world, please allow 10-25 business days.</li><li>If you have not received your order in the usual time as specified above, don't worry as delays do occasionally occur. Order processing times may be slightly longer than usual at the moment, due to increased order volumes. We apologise for any inconvenience. <strong><br/></strong>For more questions on shipping, please visit our <a href=\"https://floracurl.co.uk/pages/shipping\"><span style=\"text-decoration:underline\">Shipping & Returns</span></a> page.</li></ul>"
+          }
+        },
+        "accordion_block_2_1": {
+          "type": "text",
+          "settings": {
+            "title": "How do I track my order?",
+            "content": "<p>Upon the shipment of your order, you would have received a shipping confirmation email that contains a link to track your order.</p>"
+          }
+        },
+        "accordion_block_2_2": {
+          "type": "text",
+          "settings": {
+            "title": "Is there free shipping?",
+            "content": "<p>Yes, we offer free shipping for large UK orders, and run special free shipping promotions from time to time.  Check the cart  when you check out to see the current offer on free shipping. </p>"
+          }
+        },
+        "accordion_block_2_3": {
+          "type": "text",
+          "settings": {
+            "title": "Do you ship internationally?",
+            "content": "<p>Yes, we ship our products all over the globe.<br/><br/>Please note that free shipping is not applicable for international orders and that shipping rates could vary depending on your region.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accordion_block_2_0",
+        "accordion_block_2_1",
+        "accordion_block_2_2",
+        "accordion_block_2_3"
+      ],
+      "settings": {
+        "title": "Shipping & Delivery",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 5,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    },
+    "accordion-section-4": {
+      "type": "section-faq",
+      "blocks": {
+        "accordion_block_4_0": {
+          "type": "text",
+          "settings": {
+            "title": "Do you offer refunds?",
+            "content": "<p>Yes, we offer refunds where goods arrive damaged. <br/><br/>Please contact us at hello@maydiplus.com and include a photo of the damage and include your order number. </p>"
+          }
+        },
+        "accordion_block_4_2": {
+          "type": "text",
+          "settings": {
+            "title": "How do I return a product?",
+            "content": "<p>We hope you love our skincare. If you wish to return a product please contact us at hello@maydiplus.com</p>"
+          }
+        }
+      },
+      "block_order": [
+        "accordion_block_4_0",
+        "accordion_block_4_2"
+      ],
+      "settings": {
+        "title": "Returns & Refunds",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 5,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 128
+      }
+    },
+    "accordion-section-3": {
+      "type": "section-faq",
+      "blocks": {
+        "accordion_block_3_0": {
+          "type": "text",
+          "settings": {
+            "title": "How do I know what the ingredients are in each product?",
+            "content": "<p>Each product description within our online store lists the full ingredients of each product, plus the ingredient lists are printed on each product carton. If you have any questions about the ingredients in our products, please contact us via the chat or email us at <a href=\"mailto:hello@maydiplus.com\"><span style=\"text-decoration:underline\">hello@maydiplus.com</span></a>. </p>"
+          }
+        },
+        "accordion_block_3_1": {
+          "type": "text",
+          "settings": {
+            "title": "Are all your products vegan?",
+            "content": "<p>Yes, all of our products are suitable for vegans as none of them contain any animal derived ingredients including honey and beeswax.</p>"
+          }
+        },
+        "accordion_block_3_2": {
+          "type": "text",
+          "settings": {
+            "title": "Can I use the Rejuvenating Night Cream during the day?",
+            "content": "<p>We recommend using our Rejuvenating Night cream at night only as it contains Retinoids, a vitamin A derivative which can be unstable in UV light so works more effectively at night.  Retinoids also make skin more susceptible to sunburn so it’s important that you wear sunscreen during the day when using the Rejuvenating Night Cream. </p><p>If you prefer a night cream without retinol we recommend using our Hydrating Treatment Mask as a night cream instead. If you have questions about our products please contact us at hello@maydiplus.com</p>"
+          }
+        },
+        "text_8eqyiq": {
+          "type": "text",
+          "settings": {
+            "title": "Are your product containers recyclable?",
+            "content": "<ul><li>Yes, our glass bottles and jars and lids are recyclable and can be placed in your recycling bin for regular home collection. The exception to this is the serum pump which is not recyclable. Our supplier is developing a recyclable solution which we plan to switch to at our next manufacturing run. </li></ul>"
+          }
+        }
+      },
+      "block_order": [
+        "accordion_block_3_0",
+        "accordion_block_3_1",
+        "accordion_block_3_2",
+        "text_8eqyiq"
+      ],
+      "settings": {
+        "title": "Products and Ingredients",
+        "title_align": "text-left",
+        "title_size": 4,
+        "heading_size": 5,
+        "text_size": 5,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 64,
+        "padding_bottom": 64
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "main",
+    "accordion-section-2",
+    "accordion-section-4",
+    "accordion-section-3"
+  ]
+}

@@ -1,0 +1,122 @@
+<div class="custom-block-container">
+  {% for block in section.blocks %}
+  <div class="custom-block">
+    <img src="{{ block.settings.image | img_url: 'large' }}" alt="{{ block.settings.heading }}">
+    <h3>{{ block.settings.heading }}</h3>
+    <p>{{ block.settings.text }}</p>
+  </div>
+  {% endfor %}
+</div>
+
+<style>
+  .custom-block-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+  }
+
+  .custom-block {
+    flex: 1 1 calc(50% - 20px);
+    max-width: calc(50% - 20px);
+    background-color: #f8f8f800;
+    padding: 120px 70px;
+    border-radius: 5px;
+    z-index: 100;
+}
+
+
+  .custom-block:nth-child(odd){
+    text-align: right;
+  }
+
+  .custom-block:nth-child(even){
+    text-align: left;
+  }
+
+
+  .custom-block .custom-block p:nth-child(odd) {
+    font-size: 14px;
+    color: white;
+    text-align: right;
+    max-width: 400px;
+    margin-left: auto;
+}
+
+ .custom-block:nth-child(odd) img {
+    margin-left: auto;
+}
+
+  .custom-block:nth-child(odd) p {
+    margin-left: auto;
+    max-width: 400px;
+}
+
+.custom-block:nth-child(even) p {
+    margin-right: auto;
+    max-width: 400px;
+}
+
+  .custom-block img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 10px;
+    max-width: 90px;
+}
+
+  .custom-block h3 {
+    font-size: 18px;
+    margin: 10px 0;
+    color:white;
+  }
+
+  .custom-block p {
+    font-size: 17px;
+    color: white;
+}
+
+  @media (max-width: 992px) {
+    .custom-block {
+      flex: 1 1 100%;
+      max-width: 100%;
+    }
+  }
+</style>
+
+{% schema %}
+{
+  "name": "Custom Block Section",
+  "settings": [],
+  "blocks": [
+    {
+      "type": "block",
+      "name": "Custom Block",
+      "settings": [
+        {
+          "type": "image_picker",
+          "id": "image",
+          "label": "Image"
+        },
+        {
+          "type": "text",
+          "id": "heading",
+          "label": "Heading",
+          "default": "Block Heading"
+        },
+        {
+          "type": "textarea",
+          "id": "text",
+          "label": "Text",
+          "default": "Block text goes here."
+        }
+      ]
+    }
+  ],
+  "presets": [
+    {
+      "name": "Custom Block Section",
+      "category": "Custom"
+    }
+  ]
+}
+{% endschema %}

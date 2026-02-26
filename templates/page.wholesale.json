@@ -1,0 +1,301 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "contact-block-kicker": {
+          "type": "kicker",
+          "disabled": true,
+          "settings": {
+            "kicker": "<p>Introducing</p>",
+            "enable_line": false,
+            "text_size": 3
+          }
+        },
+        "contact-block-heading": {
+          "type": "heading",
+          "settings": {
+            "title": "Wholesale skincare products",
+            "text_size": 10
+          }
+        },
+        "text_hyDztN": {
+          "type": "text",
+          "settings": {
+            "richtext": "",
+            "text_size": 5
+          }
+        }
+      },
+      "block_order": [
+        "contact-block-kicker",
+        "contact-block-heading",
+        "text_hyDztN"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/MAYDI_Skincare_Luxury_Range.png",
+        "height": "use_screen_one_fifth",
+        "overlay_opacity": 5,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-center",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_gallery_text_mbDhxV": {
+      "type": "section-gallery-text",
+      "blocks": {
+        "text_TGWtJJ": {
+          "type": "text",
+          "settings": {
+            "title": "Explore Maydi+ Wholesale Opportunities",
+            "title_size": 5,
+            "text": "<p>Looking to stock MAYDI+™ products in your store or business? Use this contact form to reach out about our wholesale options. Whether you're an established retailer, a spa, holistic wellness centre, Ayurvedic practitioner, beauty therapist or establishing a new business, we're here to support you in bringing MAYDI+™ to more customers. You can also find us on <a href=\"https://www.faire.com/brand/b_ps98prgz8x\" target=\"_blank\" title=\"https://www.faire.com/brand/b_ps98prgz8x\"><strong>Faire.com.</strong></a></p>",
+            "body_size": 4,
+            "text_align": "text-left"
+          }
+        }
+      },
+      "block_order": [
+        "text_TGWtJJ"
+      ],
+      "settings": {
+        "bg": "palette--light bg--neutral",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1,
+        "width": "wrapper--narrow",
+        "padding_top": 22,
+        "padding_bottom": 10
+      }
+    },
+    "main": {
+      "type": "page",
+      "disabled": true,
+      "settings": {
+        "kicker": "",
+        "kicker_size": 3,
+        "show_title": false,
+        "title_size": 8,
+        "show_content": true,
+        "content_size": 5,
+        "align_text": "text-left",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_faq_mcikQY": {
+      "type": "section-faq",
+      "blocks": {
+        "text_LKhcNx": {
+          "type": "text",
+          "settings": {
+            "title": "How do I set up a wholesale account?",
+            "content": "<p>Exciting times! You can contact us at <a href=\"mailto:hello@maydiplus.com\"><span style=\"text-decoration:underline\">hello@maydiplus.com</span></a> with your details or complete the form on this page to get started. We look forward to hearing from you.<br/><br/></p>"
+          }
+        },
+        "text_eV67nY": {
+          "type": "text",
+          "settings": {
+            "title": "Do you have a minimum order quantity?",
+            "content": "<p>Yes, our case packs sizes are six for the Renewal Day Cream, Rejuvenating Night Cream and Hydrating Treatment Mask, and twelves for the Peptide Eye Cream and Brightening Daily Serum.  If you are a small independent retailer, facialist or spa and want to discuss buying in singles to get started then please contact us on <a href=\"mailto:hello@maydiplus.com\"><span style=\"text-decoration:underline\">hello@maydiplus.com</span></a> or fill out the form on this page. </p>"
+          }
+        },
+        "text_kWgzzV": {
+          "type": "text",
+          "settings": {
+            "title": "Do you help with training?",
+            "content": "<p>Absolutely - we provide free training for wholesale customers. We ideally will train you and your key team members who can cascade the training to other team members but can train your whole team if that’s your preference.</p>"
+          }
+        },
+        "text_JqwExm": {
+          "type": "text",
+          "settings": {
+            "title": "Do you have product samples?",
+            "content": "<p>We’d love to send our potential wholesale customers samples so you can try our range.</p>"
+          }
+        },
+        "text_xHeegf": {
+          "type": "text",
+          "settings": {
+            "title": "Do you charge for shipping?",
+            "content": "<p>Yes you will pay for shipping unless it’s a large wholesale order where we can agree this as part of your total order cost. We ship next day with tracking. We also sell through <a href=\"https://www.faire.com/brand/b_ps98prgz8x\"><span style=\"text-decoration:underline\">FAIRE</span></a> who offer free shipping offers to wholesale customers so  it’s worth checking out their current promotions.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "text_LKhcNx",
+        "text_eV67nY",
+        "text_kWgzzV",
+        "text_JqwExm",
+        "text_xHeegf"
+      ],
+      "name": "Accordion group",
+      "settings": {
+        "title": "FAQs",
+        "title_align": "text-left",
+        "title_size": 8,
+        "heading_size": 5,
+        "text_size": 4,
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 10,
+        "padding_bottom": 36
+      }
+    },
+    "section_double_U9wdQG": {
+      "type": "section-double",
+      "blocks": {
+        "text_MbBUg9": {
+          "type": "text",
+          "settings": {
+            "kicker": "Reviews",
+            "title": "",
+            "text": "<p>★ ★ ★ ★ ★<br/></p><p>Where do I start, this brand is exceptional. It flies off the shelves. I have placed more than one order as I have to restock often. Quality of the product is excellent, it feels and smells gorgeous and offers great skin improvement. Communication has always been excellent. Packaging is fully recyclable, packaged well and delivered on time.</p><p>Trade customer</p><p></p>",
+            "font_size": 5,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "",
+            "button_url": "",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": ""
+          }
+        },
+        "image_j64EpJ": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/FAIRE_-_Top_Shop_icon_da88af88-b647-4102-ba8d-611ac49b6e52.png",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "https://www.faire.com/brand/b_ps98prgz8x",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_MbBUg9",
+        "image_j64EpJ"
+      ],
+      "name": "Image with text",
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_gallery_iwr8YQ": {
+      "type": "section-gallery",
+      "blocks": {
+        "image_wU9838": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/https_www.faire.com_brand_b_ps98prgz8x.png",
+            "link": "https://www.faire.com/brand/b_ps98prgz8x"
+          }
+        }
+      },
+      "block_order": [
+        "image_wU9838"
+      ],
+      "disabled": true,
+      "custom_css": [],
+      "name": "Gallery",
+      "settings": {
+        "scale_image": false,
+        "wh_ratio": 1,
+        "bg": "palette--light bg--neutral",
+        "add_gutters": true,
+        "progress_bar": "mobile",
+        "grid_large": 1,
+        "grid_medium": 1,
+        "grid_mobile": 1.1,
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "contact": {
+      "type": "section-contact",
+      "blocks": {
+        "name": {
+          "type": "text",
+          "settings": {
+            "title": "Full Name"
+          }
+        },
+        "email": {
+          "type": "email",
+          "settings": {
+            "title": "Email"
+          }
+        },
+        "message": {
+          "type": "body",
+          "settings": {
+            "title": "Message"
+          }
+        }
+      },
+      "block_order": [
+        "name",
+        "email",
+        "message"
+      ],
+      "settings": {
+        "title": "Get in touch",
+        "align_text": "text-left",
+        "button_size": "btn--long",
+        "button_color": "btn--neutral",
+        "button_style": "btn--outline",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--narrow",
+        "padding_top": 0,
+        "padding_bottom": 90
+      }
+    }
+  },
+  "order": [
+    "hero",
+    "section_gallery_text_mbDhxV",
+    "main",
+    "section_faq_mcikQY",
+    "section_double_U9wdQG",
+    "section_gallery_iwr8YQ",
+    "contact"
+  ]
+}

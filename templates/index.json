@@ -1,0 +1,1005 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "section_slideshow_eziCx8": {
+      "type": "section-slideshow",
+      "blocks": {
+        "image_NEcPiy": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Website_Banner-3.png",
+            "mobile_image": "shopify://shop_images/Website_Banner-3.png",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "<p>SHOP 30% OFF UNTIL 30.11</p>",
+            "text_align": "align--bottom-left",
+            "text_color": "text--white",
+            "link_text": "USE CODE: MAYDIBF30",
+            "link": "shopify://collections/the-best-skincare-products",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "image_bDHeQ3": {
+          "type": "image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/new-jumbo.jpg",
+            "mobile_image": "shopify://shop_images/new-jumbo.jpg",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "gift clinically proven skincare this festive season",
+            "richtext": "<p>A perfect stocking filler for Mum, Sister </p><p>or Best Friend.</p>",
+            "text_align": "align--bottom-left",
+            "text_color": "text--white",
+            "link_text": "View products",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "image_WbWJK9": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Website_Banner_5.png",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "our best seller, backed by science.",
+            "richtext": "<p>Clinically proven to increase skin firmness by up to 40% in 8 weeks*</p>",
+            "text_align": "align--middle-left",
+            "text_color": "text--white",
+            "link_text": "Shop renewal day cream",
+            "link": "shopify://products/renewal-day-cream-high-performance-face-cream",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "image_JA8yPn": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Journal_Blog_Women_Face.png",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "Evidence Based Skincare That Works",
+            "richtext": "<p>Welcome to biologically intelligent beauty</p>",
+            "text_align": "align--middle-left",
+            "text_color": "text--white",
+            "link_text": "Shop Ultimate Collection",
+            "link": "shopify://products/ultimate-anti-aging-skincare-collection",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "image_DyUYE3": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/Frankincense_Tree_Somaliland_FairWild_Audit.jpg",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "Our hero ingredient, BFE-01, is FairWild certified",
+            "richtext": "<p>This is not nature borrowed. It is nature respected, studied and elevated.</p>",
+            "text_align": "align--middle-left",
+            "text_color": "text--white",
+            "link_text": "Explore More",
+            "link": "shopify://pages/sustainable-skincare",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "image_NEcPiy",
+        "image_bDHeQ3",
+        "image_WbWJK9",
+        "image_JA8yPn",
+        "image_DyUYE3"
+      ],
+      "settings": {
+        "autoplay": true,
+        "autoplay_speed": 3,
+        "preload_first_image": false,
+        "height": "use_screen_full",
+        "color_bg": "palette--light bg--neutral",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "hero": {
+      "type": "section-hero",
+      "blocks": {
+        "banner-heading": {
+          "type": "heading",
+          "settings": {
+            "title": "v",
+            "text_size": 7
+          }
+        },
+        "heading_36R6gm": {
+          "type": "heading",
+          "settings": {
+            "title": "Skincare that works",
+            "text_size": 7
+          }
+        },
+        "banner-text": {
+          "type": "text",
+          "settings": {
+            "richtext": "",
+            "text_size": 4
+          }
+        },
+        "banner-button": {
+          "type": "button",
+          "settings": {
+            "link_text_1": "View Range",
+            "link_1": "shopify://collections/the-best-skincare-products",
+            "button_size_1": "btn--long",
+            "button_style_1": "btn",
+            "button_color_1": "btn--white",
+            "link_text_2": "",
+            "link_2": "",
+            "button_size_2": "btn--long",
+            "button_style_2": "btn-text-thick-line",
+            "button_color_2": "btn--neutral",
+            "link_text_3": "",
+            "link_3": "",
+            "button_size_3": "btn--long",
+            "button_style_3": "btn-text-thick-line",
+            "button_color_3": "btn--white"
+          }
+        }
+      },
+      "block_order": [
+        "banner-heading",
+        "heading_36R6gm",
+        "banner-text",
+        "banner-button"
+      ],
+      "disabled": true,
+      "settings": {
+        "image": "shopify://shop_images/MAYDI_skincare_trio_image.png",
+        "height": "use_screen_full",
+        "overlay_opacity": 40,
+        "overlay_color": "#000000",
+        "enable_overlay_text": true,
+        "preload_image": true,
+        "content_width": 2000,
+        "text_align": "align--middle-left",
+        "text_color": "text--white",
+        "color_bg": "hero__content--transparent",
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_logos_zANhC6": {
+      "type": "section-logos",
+      "blocks": {
+        "logo_image_bCqDz7": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_4_e36bb0bd-03cc-42b8-b960-dba4877e5567.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_6YVKMn": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_5_11b6dc80-042e-4e3b-814e-df38e33f9ff9.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_Uzxyfn": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/Artboard_10.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_UTV4Bd": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_8_88b7732a-dddc-4292-b319-be48cee455c2.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_QQHi7k": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_7.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_4CdQWR": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_9_a090075f-e855-4b7a-8f4b-e3c7f5ebb305.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_W6xXF3": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/Artboard_6.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_bCqDz7",
+        "logo_image_6YVKMn",
+        "logo_image_Uzxyfn",
+        "logo_image_UTV4Bd",
+        "logo_image_QQHi7k",
+        "logo_image_4CdQWR",
+        "logo_image_W6xXF3"
+      ],
+      "settings": {
+        "title": "AS SEEN IN",
+        "bg": "palette--light bg--neutral",
+        "enable_marquee": true,
+        "marquee_speed": 30,
+        "width": "wrapper--none",
+        "padding_top": 36,
+        "padding_bottom": 60
+      }
+    },
+    "testimonials_section_ErAFeE": {
+      "type": "testimonials-section",
+      "blocks": {
+        "testimonial_Jd7ekW": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/favicon.png",
+            "testimonial_heading": "<p>I absolutely <strong>loved the whole range!</strong> The night cream felt so decadent – it was like having a <strong>luxury facial</strong> at home. Within a few weeks I noticed a<strong> distinct difference</strong> around my eyes, and people were commenting on how <strong>healthy</strong> my skin was looking.</p>",
+            "testimonial_text": "Rhian, Pembrokeshire, UK - ⭐⭐⭐⭐⭐"
+          }
+        },
+        "testimonial_ANdrwV": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/favicon.png",
+            "testimonial_heading": "<p>I have been very <strong>impressed </strong>with this cream which I have been using for 2 months. The non greasy formula is quickly absorbed and my skin feels <strong>nourished and appears plumper.</strong> Fine lines are not so obvious and my skin tone has <strong>noticeably improved so much</strong> so that I feel happy not wearing foundation.</p>",
+            "testimonial_text": "Monica, Bristol, UK - ⭐⭐⭐⭐⭐"
+          }
+        },
+        "testimonial_jcBb7x": {
+          "type": "testimonial",
+          "settings": {
+            "testimonial_image": "shopify://shop_images/MaydiSquare.svg",
+            "testimonial_heading": "<p>I’m delighted with the MAYDI+ range and can see a difference in the <strong>radiance and smoothness of my skin</strong>. My lines and wrinkles are starting to fade around my eyes, mouth and forehead. <strong>The eye cream is amazing</strong> and my eyes look more open and lifted. Products feel luxurious to use and I highly <strong>recommend the whole range. </strong></p>",
+            "testimonial_text": "Ann, Oxford, UK - ⭐⭐⭐⭐⭐"
+          }
+        }
+      },
+      "block_order": [
+        "testimonial_Jd7ekW",
+        "testimonial_ANdrwV",
+        "testimonial_jcBb7x"
+      ],
+      "settings": {}
+    },
+    "section_richtext_fQXinV": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_ERNgH4": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "Biology Rewritten. Longevity Engineered.",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "text_PMgNqQ": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Welcome to MAYDI+<strong>™</strong>, a new era of performance skincare. Powered by our proprietary bioactive <strong>BFE-01</strong>, clinically proven to protect collagen and preserve structure, our products are guided by the <strong>Sanavive Longevity System</strong>, a biologically intelligent framework that strengthens skin from within. More than anti-ageing, we deliver future-proof skincare: results that last, resilience that grows, and rituals that elevate your daily routine into a science-backed investment in skin vitality.</p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_ERNgH4",
+        "text_PMgNqQ"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 450,
+        "width": "wrapper",
+        "padding_top": 100,
+        "padding_bottom": 100
+      }
+    },
+    "tabs": {
+      "type": "section-collection-tabs",
+      "blocks": {
+        "tab-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "the-best-skincare-products",
+            "title": "Our Skincare Range"
+          }
+        },
+        "tab-1": {
+          "type": "collection",
+          "settings": {
+            "collection": "skincare-sets-and-collections",
+            "title": "Skincare Collections"
+          }
+        }
+      },
+      "block_order": [
+        "tab-0",
+        "tab-1"
+      ],
+      "settings": {
+        "title": "",
+        "progress_bar": "mobile",
+        "grid_large": 5,
+        "grid_medium": 3,
+        "grid_mobile": 1.2,
+        "limit": 6,
+        "bg": "palette--light bg--neutral",
+        "width": "wrapper--full",
+        "padding_top": 0,
+        "padding_bottom": 36
+      }
+    },
+    "section_richtext_TVKeYn": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_YXkqtD": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "Purposeful Provenance, Elevated by Science",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "text_YWyLL9": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At the heart of MAYDI+<strong>™</strong> is the rare <strong>Maydi frankincense</strong> <strong>resin</strong>, harvested in the Sanaag region of Somaliland and known for centuries for its healing and strengthening properties. We protect this natural treasure through <strong>FairWild-certified sourcing</strong>, ensuring biodiversity, ethical partnerships, and respect for local communities. This is skincare with purpose: honouring <strong>ancestral wisdom </strong>while advancing it through modern biotechnology. With MAYDI+<strong>™</strong>, you’re not just choosing a product, you’re choosing skincare rooted in <strong>authentic provenance </strong>and elevated into a clinically proven longevity system for skin resilience.</p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_YXkqtD",
+        "text_YWyLL9"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 450,
+        "width": "wrapper",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "section_double_qeVXYY": {
+      "type": "section-double",
+      "blocks": {
+        "text_qJAnkF": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "Scientific Credibility You Can Trust",
+            "text": "<p>Every MAYDI+™ formula is built on <strong>clinical alignment </strong>and <strong>data-driven results</strong>. Our proprietary bioactive extract, <strong>BFE-01</strong>, is clinically proven to inhibit collagen breakdown, interrupt inflammatory ageing, and protect skin’s structure over time. We’ve invested in <strong>independent clinical trials</strong>, consumer studies, and lab research to validate every claim, so when we say results, we mean <strong>visible, measurable transformation</strong>. This is science-led skincare designed for real women, real lives, and real longevity.</p>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "Learn More",
+            "button_url": "https://maydiplus.com/pages/the-science",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7"
+          }
+        },
+        "image_bVCgCB": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/MAYDI_Skincare_-_woman_applying_cream_to_face.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "text_qJAnkF",
+        "image_bVCgCB"
+      ],
+      "settings": {
+        "height": "use_screen_two_thirds",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 36,
+        "padding_bottom": 0
+      }
+    },
+    "double": {
+      "type": "section-double",
+      "blocks": {
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/item-with-gradient.jpg",
+            "overlay_opacity": 0,
+            "overlay_color": "#000000",
+            "enable_overlay_text": false,
+            "kicker": "",
+            "title": "",
+            "richtext": "",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "kicker": "",
+            "title": "The Sanavive Longevity System: A Framework for Lasting Skin Vitality",
+            "text": "<p>Unique to MAYDI+™, the <strong>Sanavive Longevity System </strong>is our biologically intelligent blueprint for skin that holds together beautifully at every stage of life. By combining BFE-01 with clinically aligned actives such as peptides, retinoids, ceramides, and arctic enzymes, Sanavive works on three critical levels: preserving collagen, calming inflammation, and strengthening the barrier. This is not a trend, it’s a scientifically structured, long-term skincare philosophy designed to deliver <strong>strength, radiance, and resilience from within.</strong></p>",
+            "font_size": 4,
+            "text_columns": 1,
+            "align_text": "text-left",
+            "button_text": "See the results",
+            "button_url": "shopify://pages/the-science-best-skincare-for-mature-skin",
+            "button_color": "btn--neutral",
+            "button_style": "btn-text-thick-line",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7"
+          }
+        }
+      },
+      "block_order": [
+        "image",
+        "text"
+      ],
+      "settings": {
+        "height": "use_screen_two_thirds",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "custom": {
+      "type": "section-custom-content",
+      "blocks": {
+        "video-0": {
+          "type": "collection",
+          "settings": {
+            "collection": "",
+            "kicker": "Shop the look",
+            "align_text": "text-center",
+            "text_color": "text--neutral",
+            "bg_color": "#f7f7f7",
+            "bg_accent": "#ffffff"
+          }
+        },
+        "video_9wCWLP": {
+          "type": "video",
+          "settings": {
+            "object_position": "center-center",
+            "video_link": "https://www.youtube.com/watch?v=_9VUPq3SxOc",
+            "popup_text": "",
+            "kicker": "Introducing",
+            "title": "Featured video",
+            "richtext": "<p>This area is used to describe your video’s details.</p>",
+            "text_align": "align--middle-center",
+            "text_color": "text--white",
+            "overlay_opacity": 15,
+            "overlay_color": "#000000",
+            "link_text": "",
+            "link": "",
+            "button_color": "btn--white",
+            "button_style": "btn"
+          }
+        }
+      },
+      "block_order": [
+        "video-0",
+        "video_9wCWLP"
+      ],
+      "disabled": true,
+      "settings": {
+        "height": "use_screen_one_half",
+        "brick_gutter": 0,
+        "borders": false,
+        "bg_color": "",
+        "preload_image": false,
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_image_DBiaca": {
+      "type": "section-image",
+      "name": "Image",
+      "settings": {
+        "image": "shopify://shop_images/Website_Homepage_Graphic.png",
+        "max_width": 100,
+        "x_align": "center",
+        "color_bg": "palette--light bg--neutral",
+        "width": "wrapper",
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_look_mEA3pz": {
+      "type": "section-look",
+      "blocks": {
+        "product_MThHdC": {
+          "type": "product",
+          "settings": {
+            "product": "brightening-daily-face-serum-30ml",
+            "position_x": 33,
+            "position_y": 68,
+            "position_x_mobile": 50,
+            "position_y_mobile": 50
+          }
+        },
+        "product_7wtYJB": {
+          "type": "product",
+          "settings": {
+            "product": "renewal-day-cream-high-performance-face-cream",
+            "position_x": 60,
+            "position_y": 44,
+            "position_x_mobile": 50,
+            "position_y_mobile": 50
+          }
+        },
+        "product_3WzXYR": {
+          "type": "product",
+          "settings": {
+            "product": "rejuvenating-night-cream-high-performance-retinol-cream",
+            "position_x": 44,
+            "position_y": 85,
+            "position_x_mobile": 50,
+            "position_y_mobile": 50
+          }
+        },
+        "product_wnXPCW": {
+          "type": "product",
+          "settings": {
+            "product": "peptide-eye-cream-15ml",
+            "position_x": 100,
+            "position_y": 50,
+            "position_x_mobile": 50,
+            "position_y_mobile": 100
+          }
+        },
+        "product_xJAife": {
+          "type": "product",
+          "settings": {
+            "product": "treatment-hydrating-face-mask",
+            "position_x": 100,
+            "position_y": 100,
+            "position_x_mobile": 97,
+            "position_y_mobile": 0
+          }
+        }
+      },
+      "block_order": [
+        "product_MThHdC",
+        "product_7wtYJB",
+        "product_3WzXYR",
+        "product_wnXPCW",
+        "product_xJAife"
+      ],
+      "settings": {
+        "image": "shopify://shop_images/pot-tumble.jpg",
+        "wh_ratio": 1.7,
+        "default_open": true,
+        "dot_color": "palette--dark bg--invert",
+        "card_color": "palette--light bg--neutral",
+        "position": "look__products__holder--right",
+        "grid_small": 1.2,
+        "image_mobile_enable": true,
+        "wh_ratio_mobile": 1.1,
+        "width": "wrapper--none",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "icons": {
+      "type": "section-icons",
+      "blocks": {
+        "icons-0": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-shipment-world",
+            "icon_color": "#aaaaaa",
+            "title": "Free UK shipping",
+            "text": "<p>Free shipping within the UK</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-1": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-payment",
+            "icon_color": "#aaaaaa",
+            "title": "Customer discount",
+            "text": "<p>15% off your first order</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        },
+        "icons-2": {
+          "type": "icon_block",
+          "settings": {
+            "icon_name": "icon-chat",
+            "icon_color": "#aaaaaa",
+            "title": "Chat with us",
+            "text": "<p>Have a question? Chat with us today</p>",
+            "link_text": "",
+            "link_url": ""
+          }
+        }
+      },
+      "block_order": [
+        "icons-0",
+        "icons-1",
+        "icons-2"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--neutral",
+        "icons_size": 30,
+        "icon_alignment": "icon--top",
+        "layout": "grid--stacked",
+        "align_text": "text-center",
+        "width": "wrapper",
+        "padding_top": 80,
+        "padding_bottom": 60
+      }
+    },
+    "section_video_Mh8xX9": {
+      "type": "section-video",
+      "blocks": {
+        "heading_BYjBqQ": {
+          "type": "heading",
+          "settings": {
+            "title": "Green Chemistry: Where Nature Meets Next-Gen Biotech",
+            "text_size": 8
+          }
+        },
+        "kicker_gaGyax": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "FairWild certified for ethical standards and sustainable harvesting practices",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "text_ChJhid": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At MAYDI+™, sustainability is not an afterthought, it’s embedded in our formulations. Guided by the principles of <strong>green chemistry</strong>, we use <strong>ethical extraction methods </strong>and advanced biotechnology to transform natural resources into <strong>potent, bioavailable actives</strong>. Our processes respect both the plant’s power and the skin’s intelligence, ensuring that every drop of BFE-01 retains its integrity while minimising environmental impact. From FairWild sourcing to clean formulations, MAYDI+™ redefines <strong>eco-conscious, high-performance skincare </strong>for the modern era.</p>",
+            "text_size": 4
+          }
+        },
+        "button_m3kXre": {
+          "type": "button",
+          "settings": {
+            "link_text_1": "Find out more",
+            "link_1": "https://maydiplus.com/pages/fairwild",
+            "button_size_1": "btn--long",
+            "button_style_1": "btn",
+            "button_color_1": "btn--white",
+            "link_text_2": "",
+            "link_2": "",
+            "button_size_2": "btn--long",
+            "button_style_2": "btn-text-thick-line",
+            "button_color_2": "btn--white",
+            "link_text_3": "",
+            "link_3": "",
+            "button_size_3": "btn--long",
+            "button_style_3": "btn-text-thick-line",
+            "button_color_3": "btn--white"
+          }
+        }
+      },
+      "block_order": [
+        "heading_BYjBqQ",
+        "kicker_gaGyax",
+        "text_ChJhid",
+        "button_m3kXre"
+      ],
+      "settings": {
+        "height": "use_screen_three_quarters",
+        "color_bg": "palette--light bg--neutral",
+        "video_bg": "shopify://files/videos/Fair Wild Stabalized Clips Original.mp4",
+        "object_position": "center-center",
+        "preload_image": false,
+        "text_align": "align--bottom-left",
+        "text_color": "text--white",
+        "overlay_opacity": 35,
+        "overlay_color": "#000000",
+        "enable_overlay_text": false,
+        "width": "wrapper--full",
+        "padding_top": 60,
+        "padding_bottom": 0
+      }
+    },
+    "section_richtext_KUcW76": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_jbYFyH": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "Customer Reviews",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "text_L6MJWr": {
+          "type": "text",
+          "settings": {
+            "text": "<p>See what our customers are saying about their experience and their results with our products.  </p><p><em><strong>83% of women said their skin felt firmer after just 2 weeks of using the Renewal Day Cream</strong></em></p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_jbYFyH",
+        "text_L6MJWr"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 450,
+        "width": "wrapper",
+        "padding_top": 100,
+        "padding_bottom": 120
+      }
+    },
+    "section_richtext_wdiw9A": {
+      "type": "section-richtext",
+      "blocks": {
+        "kicker_jxRMLN": {
+          "type": "kicker",
+          "settings": {
+            "kicker": "MAYDI+™ ETHOS",
+            "enable_line": true,
+            "text_size": 4
+          }
+        },
+        "text_7iUiJW": {
+          "type": "text",
+          "settings": {
+            "text": "<p>At MAYDI+<strong>™</strong>, our ethos is built on the harmony of heritage, science, and sustainability. We honour the <strong>ancestral wisdom </strong>of the rare Maydi <strong>frankincense </strong>resin through <strong>FairWild-certified sourcing</strong>, ensuring ethical partnerships and biodiversity protection. We elevate this provenance with <strong>scientific credibility</strong>, formulating every product with clinically proven actives that deliver measurable results. Guided by the principles of <strong>green chemistry</strong>, our formulations respect both the power of nature and the intelligence of skin, transforming raw ingredients into bioavailable performance skincare. Above all, we believe in <strong>living well</strong>, a philosophy rooted in the <strong>Sanavive Longevity System</strong>, designed to preserve structure, resilience, and vitality so skin holds beautifully through every stage of life.</p>",
+            "text_size": 4,
+            "text_columns": 1
+          }
+        }
+      },
+      "block_order": [
+        "kicker_jxRMLN",
+        "text_7iUiJW"
+      ],
+      "settings": {
+        "align_text": "text-center",
+        "text_color": "text--neutral",
+        "bg": "palette--light bg--neutral",
+        "content_width": 450,
+        "width": "wrapper",
+        "padding_top": 80,
+        "padding_bottom": 80
+      }
+    },
+    "logos": {
+      "type": "section-logos",
+      "blocks": {
+        "logo_image_zEqUHh": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/FairWild_Logo.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo-1": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/clinically.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo-2": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/madeinuk.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo-3": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/vegan.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_bi97MT": {
+          "type": "logo_image",
+          "disabled": true,
+          "settings": {
+            "image": "shopify://shop_images/100-1001081_good-housekeeping-good-housekeeping-logo-png-transparent-png.png",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo-4": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/user-trials.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_bD6LJN": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/maydi.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        },
+        "logo_image_nmhpG6": {
+          "type": "logo_image",
+          "settings": {
+            "image": "shopify://shop_images/fsc.svg",
+            "block_heading": "Your Heading Here",
+            "link": "",
+            "new_tab": true,
+            "width": 140,
+            "spacing": 50
+          }
+        }
+      },
+      "block_order": [
+        "logo_image_zEqUHh",
+        "logo-1",
+        "logo-2",
+        "logo-3",
+        "logo_image_bi97MT",
+        "logo-4",
+        "logo_image_bD6LJN",
+        "logo_image_nmhpG6"
+      ],
+      "settings": {
+        "title": "",
+        "bg": "palette--light bg--neutral",
+        "enable_marquee": true,
+        "marquee_speed": 30,
+        "width": "wrapper--none",
+        "padding_top": 36,
+        "padding_bottom": 60
+      }
+    }
+  },
+  "order": [
+    "section_slideshow_eziCx8",
+    "hero",
+    "section_logos_zANhC6",
+    "testimonials_section_ErAFeE",
+    "section_richtext_fQXinV",
+    "tabs",
+    "section_richtext_TVKeYn",
+    "section_double_qeVXYY",
+    "double",
+    "custom",
+    "section_image_DBiaca",
+    "section_look_mEA3pz",
+    "icons",
+    "section_video_Mh8xX9",
+    "section_richtext_KUcW76",
+    "section_richtext_wdiw9A",
+    "logos"
+  ]
+}
